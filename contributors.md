@@ -7,5 +7,4 @@ Add your details below:
 | Name | GitHub Username | Contribution |
 |------|-----------------|--------------|
 | Instructor | instructor | Repository Creator |
-
-Spandan | @SpanzZzy | Done
+| Spandan | @SpanzZzy | Done |
